@@ -1,0 +1,110 @@
+# =============================================================================
+# Python y entornos virtuales
+# =============================================================================
+.venv/
+venv/
+env/
+.conda/
+*.py[cod]
+__pycache__/
+*.so
+*.egg
+*.egg-info/
+build/
+dist/
+
+# =============================================================================
+# Jupyter
+# =============================================================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# =============================================================================
+# Sistema operativo
+# =============================================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =============================================================================
+# Editores / IDEs
+# =============================================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =============================================================================
+# Datos crudos de la competencia (Kaggle)
+# =============================================================================
+data/
+*.zip
+
+# =============================================================================
+# Artefactos de modelos (muy pesados, no van al repo)
+# =============================================================================
+*.joblib
+*.pkl
+*.pickle
+*.keras
+*.h5
+*.pt
+*.pth
+
+# Carpetas completas con modelos guardados
+modelos_prueba/
+comparacion_modelos_ult/
+notebooks/resultados_comparacion/
+notebooks/model_selection/
+
+# =============================================================================
+# Logs y outputs temporales
+# =============================================================================
+*.log
+*.out
+
+# =============================================================================
+# Backups locales y archivos de trabajo
+# =============================================================================
+_backup_pre_reset/
+*.bak
+*.tmp
+*.patch
+*.orig
+
+# Lock files de LibreOffice / Office
+.~lock.*#
+~$*
+
+# =============================================================================
+# Documentos de trabajo personales (no entran al repo)
+# =============================================================================
+*.docx
+*.doc
+informe.md
+curva-aprendizaje.png
+feature-importance.jpeg
+
+# CSVs sueltos en raíz que son outputs intermedios
+/merged_ranking_ds_*.csv
+/comparacion_modelos.csv
+
+# =============================================================================
+# Comet ML y credenciales
+# =============================================================================
+.comet.config
+.env
+.env.*
+!.env.example
+*credentials*
+*.secret
+
+# =============================================================================
+# Salida de submission de Kaggle (regenerable, no requerida en el repo)
+# Mantenemos sample_submission.csv del grupo (necesario para reproducir).
+# =============================================================================
+/submission*.csv
+/notebooks/submission*.csv
+G_submission.csv
+!grupo_G/**/sample_submission.csv

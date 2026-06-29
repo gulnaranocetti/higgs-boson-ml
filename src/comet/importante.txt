@@ -1,0 +1,5 @@
+El archivo <(prototipo)test_train_higgs> contiene los pasos que se deben de seguir para poder subir una nueva version de un modelo entrenado a Comet, esto:
+    - O bien se puede realizar directamente con archivos .py
+    - O bien se pueden importar las funciones necesarias al archivo .ipynb donde se este trabajando y realizar un proceso similar
+
+-> La logica de subida de archivos ya se encarga de que en el caso de que no exista una version del modelo subida, esa version sea la nro. 1
